@@ -1,0 +1,13 @@
+<div class="project">
+  <h3>AI Object Detection</h3>
+  <p>
+    An object detection application using YOLO and Python
+    for detecting objects in images.
+  </p>
+
+  <a href="https://github.com/YOUR-USERNAME/YOUR-REPOSITORY"
+     target="_blank"
+     class="btn">
+     View Project
+  </a>
+</div>
